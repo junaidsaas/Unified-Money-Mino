@@ -1,0 +1,28 @@
+.footer-bar {
+  padding: 10px 30px;
+  bottom: 0px;
+  width: 100%;
+  font-weight: 300;
+  background: #ffffff94;
+  box-shadow: rgba(0, 0, 0, 0.1) 1px 1px 5px;
+}
+
+.footer-bar .white {
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .footer-bar{
+    font-size: 11px;
+  }
+  .hide-on-mobile{display: none;}
+}/*End 476 */
+
+@media (max-width: 767px) {
+  .footer-bar {
+    position: unset !important;
+  }
+  .bottom-md-space {
+    margin-bottom: 10px;
+  }
+} /*End 767*/

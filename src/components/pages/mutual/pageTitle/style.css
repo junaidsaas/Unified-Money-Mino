@@ -1,0 +1,38 @@
+.pageTitle {
+  font-size: 2em;
+  margin: 0;
+}
+.pageTitle span {
+  font-weight: 400;
+}
+
+.breadcrumb {
+  text-align: right;
+  margin-top: 42px;
+}
+
+.pageTitleLasIcon {
+  font-size: 17px;
+  margin-right: 5px;
+  position: relative;
+  top: 2px;
+}
+
+@media (max-width: 767px) {
+  .pageTitle {
+    padding: 0px;
+    font-size: 24px;
+  }
+  .breadcrumb {
+    text-align: left;
+    margin-top: 0px !important;
+    padding: 0px;
+    padding-bottom: 10px;
+  }
+} /*End 767*/
+/* 
+@media (max-width: 467px) {
+  .breadcrumb {
+    padding-bottom: 10px;
+  }
+} End 476 */

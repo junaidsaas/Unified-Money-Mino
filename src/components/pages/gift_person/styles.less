@@ -1,0 +1,116 @@
+@import '../../../css/less-variables.less';
+.gift_person_container {
+  position: relative;
+  // background: #fff;
+  border: 1px dashed #d4d4d4;
+  // max-width: 400px;
+  padding: 20px;
+  border-radius: 5px;
+
+  // background: rgb(250, 250, 250);
+  // background: -moz-linear-gradient(
+  //   0deg,
+  //   rgba(250, 250, 250, 1) 0%,
+  //   rgba(240, 240, 240, 1) 100%
+  // );
+  // background: -webkit-linear-gradient(
+  //   0deg,
+  //   rgba(250, 250, 250, 1) 0%,
+  //   rgba(240, 240, 240, 1) 100%
+  // );
+  // background: linear-gradient(
+  //   0deg,
+  //   rgba(250, 250, 250, 1) 0%,
+  //   rgba(240, 240, 240, 1) 100%
+  // );
+  // filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#fafafa",endColorstr="#f0f0f0",GradientType=1);
+  .no_data {
+    position: absolute;
+    z-index: 10;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #00000075;
+    text-align: center;
+    h2 {
+      color: #fff;
+      font-size: 28px;
+      margin: 0;
+    }
+    p {
+      color: #fff;
+      font-size: 20px;
+      margin: 0;
+    }
+  }
+
+  label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #737373;
+  }
+  .value {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .icon {
+    // border: 1px solid #bfbfbf;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-right: 10px;
+    font-size: 18px;
+    background: @theme-color-1;
+    color: #fff;
+  }
+  // label:last-child {
+  //   padding-bottom: 0px;
+  // }
+
+  .ant-input-affix-wrapper,
+  .ant-input-affix-wrapper input {
+    background: #fff;
+    color: #797979;
+  }
+  .ant-input-affix-wrapper input {
+    padding-left: 10px;
+  }
+
+  .ant-skeleton-with-avatar .ant-skeleton-content .ant-skeleton-title {
+    margin-top: 3px !important;
+  }
+  .ant-skeleton-paragraph {
+    margin-top: 8px !important;
+    margin-bottom: 26px;
+  }
+} //End gift_person_container
+
+@media (max-width: 991px) {
+  .gift_person_container {
+    .col-first,
+    .col-second {
+      padding-bottom: 24px;
+    }
+  }
+} //End 991
+@media (max-width: 576px) {
+  .gift_person_container {
+    padding: 10px;
+    label,
+    .value {
+      font-size: 12px;
+    }
+    .icon {
+      width: 35px;
+      height: 35px;
+    }
+  }
+} // End 476

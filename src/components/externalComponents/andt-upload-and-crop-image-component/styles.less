@@ -1,0 +1,146 @@
+.img-crop-and-upload-01-container {
+  display: flex;
+  justify-content: center;
+  .circle-img-upload-btn {
+    // border: 1px solid red;
+    position: relative;
+    border: 3px solid #e63440 !important;
+    border-radius: 100px;
+    padding: 4px;
+    button {
+      position: absolute;
+      background: #e7494c;
+      border: unset;
+      border-radius: 100px;
+      color: #fff;
+      width: 40px;
+      height: 40px;
+      line-height: 27px;
+      border: 2px solid #ffffff;
+      box-shadow: 0px 0px 3px 0px #383838;
+      right:-5px;
+      cursor: pointer;
+      outline:unset;
+      font-size: 16px;
+    }
+  }
+  .square-img-upload-btn {
+  }
+}
+.img-crop-and-upload-01-container-modal {
+  position: relative;
+  .drag-file-preview {
+    border: 1px solid #dbdbdb;
+    position: relative;
+  }
+  .drag-file-upload-input {
+    border: 1px solid green;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    bottom: 0;
+    padding: 7px;
+    opacity: 0;
+    z-index: 10;
+    cursor: pointer;
+  }
+  .drag-file-upload-preview {
+    border: none;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.6509803921568628);
+    padding: 11px 20px;
+    border-radius: 0;
+    width: 100%;
+    // border-radius: 0 0 3px 3px;
+    cursor: pointer;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+  }
+  .drag-file-upload-preview:after {
+    content: 'Upload another image';
+    color: #fff;
+    display: flex;
+    justify-content: center;
+  }
+  .drag-file-flex-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    // border: 1px dashed #d9d9d9;
+    // border-radius: 5px;
+  }
+  .drag-file-uploader {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .drag-file-placeholder {
+    height: 300px;
+    background-image: url('./dragIcon.png');
+    background-position: center 49px;
+    background-repeat: no-repeat;
+    background-size: 110px;
+    border: 1px dashed #d9d9d9;
+    border-radius: 5px;
+    .drag-file-heading,
+    .drag-file-sub-heading {
+      height: 100%;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+    }
+    .drag-file-heading:after,
+    .drag-file-sub-heading:after {
+      content: 'Drag and drop or click here';
+      color: #677682;
+      font-size: 34px;
+      position: relative;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      // text-align: center;
+      // bottom: -170px;
+      height: 100%;
+      bottom: -50px;
+    }
+    .drag-file-sub-heading:after {
+      content: 'to upload your image';
+      font-size: 24px;
+      color: #a6b6c2;
+      font-weight: unset;
+      bottom: -85px;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-heading:after, .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-sub-heading:after{
+    font-size: 26px;
+  }
+  .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-sub-heading:after{
+    font-size: 18px;
+    bottom: -76px;
+  }
+}
+
+@media (max-width: 567px) {
+  .img-crop-and-upload-01-container-modal .drag-file-placeholder{
+    // border:2px solid red !important;
+    height: 250px;
+    background-size:70px;
+  }
+  .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-heading:after, .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-sub-heading:after{
+    font-size: 16px;
+  }
+  .img-crop-and-upload-01-container-modal .drag-file-placeholder .drag-file-sub-heading:after{
+    font-size: 12px;
+    bottom: -72px;
+  }
+}

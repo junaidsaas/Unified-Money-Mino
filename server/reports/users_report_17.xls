@@ -1,0 +1,119 @@
+
+    <html xmlns:x="urn:schemas-microsoft-com:office:excel">
+    <head>
+      <title>Reporting</title>
+      <!--[if gte mso 9]>
+      <xml>
+          <x:ExcelWorkbook>
+              <x:ExcelWorksheets>
+                  <x:ExcelWorksheet>
+                      <x:Name>Student Data</x:Name>
+                      <x:WorksheetOptions>
+                          <x:Print>
+                              <x:ValidPrinterInfo/>
+                          </x:Print>
+                      </x:WorksheetOptions>
+                  </x:ExcelWorksheet>
+              </x:ExcelWorksheets>
+          </x:ExcelWorkbook>
+      </xml>
+      <![endif]-->
+      <style>
+        .list_table{
+          font-size: 12px;
+          border-left:1px solid #d8d8d8;
+        }
+        .list_table th{
+          padding:6px 10px;
+          border-top:1px solid #d8d8d8;
+          text-align:left;
+          border-bottom: 1px solid #e2e2e2;
+          border-right:1px solid #d8d8d8
+        }
+        .list_table td{
+          padding:4px 10px;
+          border-bottom: 1px solid #e2e2e2;
+          border-right:1px solid #d8d8d8
+        }
+        .list_table tr:nth-child(even) {background: #f5f5f5}
+        .list_table tr:nth-child(odd) {background: #FFF}
+      </style>
+    </head>
+    <body style="font-family: 'Roboto', sans-serif;">
+  
+    <table width="100%" class="list_table" cellspacing="0px">
+      <tr>
+        <th width="5%">Sr</th>
+        <th width="18%">Full name</th>
+        <th width="11%">Username</th>
+        <th width="18%">Email Address</th>
+        <th width="14%">Contact Number</th>
+        <th>Country</th>
+        <th>Board Name</th>
+        <th>Current Level</th>
+        <th>Sponsor Name</th><th width="8%">Reg. By</th>
+        <th>Payment Method</th>
+        <th>Paypal Email</th>
+        <th>Zelle Email/Phone</th>
+        <th>Cash App Code</th>
+        <th width="8%">Status</th>
+        <th width="18%">Join Date</th>
+      </tr>
+    
+      <tr>
+        <td>1</td>
+        <td>Shabbir </td>
+        <td>shabbir</td>
+        <td>shabbir@gmail.com</td>
+        <td>7987979879</td>
+        <td>Albania</td>
+        <td>One board option ($5)</td>
+        <td>Level 1</td>
+        <td>-</td>
+        <td>Web</td>
+        <td>PayPal</td>
+        <td>shabbirpaypal@gmail.com</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Delete</td>
+        <td>Jun 20th 2021, 07:04:57 AM</td>
+      </tr>
+    
+      <tr>
+        <td>2</td>
+        <td>Danish Fazal</td>
+        <td>danish</td>
+        <td>danish@gmail.com</td>
+        <td>3452345</td>
+        <td>Pakistan</td>
+        <td>Second board option ($100)</td>
+        <td>Level 1</td>
+        <td>Kashif Fazal</td>
+        <td>App</td>
+        <td>PayPal</td>
+        <td>kashif@gmail.coaa</td>
+        <td>-</td>
+        <td>-</td>
+        <td>Active</td>
+        <td>Jun 19th 2021, 09:38:17 AM</td>
+      </tr>
+    
+      <tr>
+        <td>3</td>
+        <td>Kashif Fazal</td>
+        <td>kashif</td>
+        <td>kashif@gmail.com</td>
+        <td>03152048416</td>
+        <td>Pakistan</td>
+        <td>One board option ($5)</td>
+        <td>Level 2</td>
+        <td>-</td>
+        <td>App</td>
+        <td>Zelle</td>
+        <td>paypal@gmail.com</td>
+        <td>zelle@gmail.com</td>
+        <td>45345</td>
+        <td>Active</td>
+        <td>Jun 19th 2021, 09:36:51 AM</td>
+      </tr>
+    </table></body></html>

@@ -1,0 +1,173 @@
+CREATE TABLE umm_users
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	general_user_ref_id text DEFAULT NULL,
+	first_name text DEFAULT NULL,
+	last_name text DEFAULT NULL,
+	username text DEFAULT NULL,
+  password text DEFAULT NULL,
+	contact_number text DEFAULT NULL,
+	email text DEFAULT NULL,
+	profileImage text DEFAULT NULL,
+  role text DEFAULT NULL,
+  status text DEFAULT NULL,
+	current_login  text DEFAULT NULL,
+	last_login  text DEFAULT NULL,
+	second_last_login text DEFAULT NULL,
+	login_history  text DEFAULT NULL,
+	cronJob_id text DEFAULT NULL,
+	cronJob_status text DEFAULT NULL,
+  inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+  inserted_by text DEFAULT NULL,
+  updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_users_role
+( id INT AUTO_INCREMENT PRIMARY KEY,
+  role text DEFAULT NULL,
+	linkRole text DEFAULT NULL,
+	description text DEFAULT NULL,
+	permission_ref_ids text DEFAULT NULL,
+	hideForOthers text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_users_permission
+( id INT AUTO_INCREMENT PRIMARY KEY,
+  permission text DEFAULT NULL,
+	description text DEFAULT NULL
+);
+
+CREATE TABLE umm_users_status
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	status text DEFAULT NULL,
+	description text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_dropdown_country_list
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	name text DEFAULT NULL
+);
+
+CREATE TABLE umm_dropdown_board_list
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	name text DEFAULT NULL,
+	urlName text DEFAULT NULL,
+	dollar text DEFAULT NULL,
+	reGift text DEFAULT NULL,
+	totalReferralPerLevel text DEFAULT NULL,
+	totalLevel text DEFAULT NULL,
+	treeChartLayerCount text DEFAULT NULL
+);
+
+CREATE TABLE umm_dropdown_payment_method_list
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	name text DEFAULT NULL
+);
+
+
+CREATE TABLE umm_general_users
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	first_name text DEFAULT NULL,
+	last_name text DEFAULT NULL,
+	email text DEFAULT NULL,
+	country_ref_id text DEFAULT NULL,
+	contact_number text DEFAULT NULL,
+	board_options_ref_id text DEFAULT NULL,
+	payment_method_ref_id text DEFAULT NULL,
+	paypal_email text DEFAULT NULL,
+	zelle_email_phone text DEFAULT NULL,
+	cash_app_code text DEFAULT NULL,
+	current_level text DEFAULT NULL,
+	ref_count_level text DEFAULT NULL,
+	cl_gift_sent_status text DEFAULT NULL,
+	cl_gift_received_status text DEFAULT NULL,
+	cl_gift_receiver_ref_id text DEFAULT NULL,
+	last_gift_ref_id text DEFAULT NULL,
+	last_gift_approve_by_gift_person text DEFAULT NULL,
+	rec_btn_toggle_at_bar text DEFAULT NULL,
+	sponsor_ref_id text DEFAULT NULL,
+	sponsor_parent_ref_id text DEFAULT NULL,
+	status text DEFAULT NULL,
+	external_form text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+
+CREATE TABLE umm_gift
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	sender_ref_id text DEFAULT NULL,
+	receiver_ref_id text DEFAULT NULL,
+	board_ref_id text DEFAULT NULL,
+	sent_on_level text DEFAULT NULL,
+	amount text DEFAULT NULL,
+	status text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_gift_total_amount
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	user_ref_id text DEFAULT NULL,
+	rec_unapproved_amount text DEFAULT NULL,
+	rec_approved_amount text DEFAULT NULL,
+	sent_unapproved_amount text DEFAULT NULL,
+	sent_approved_amount text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_ticket_generation
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	ref_number text DEFAULT NULL,
+	subject text DEFAULT NULL,
+	message text DEFAULT NULL,
+	file text DEFAULT NULL,
+	status text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);
+
+CREATE TABLE umm_ticket_conversation
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	ticket_ref_id text DEFAULT NULL,
+	message text DEFAULT NULL,
+	admin_ref_id text DEFAULT NULL,
+	client_ref_id text DEFAULT NULL,
+	inserted_date text DEFAULT NULL,
+  inserted_time text DEFAULT NULL,
+	inserted_by text DEFAULT NULL,
+	updated_date text DEFAULT NULL,
+  updated_time text DEFAULT NULL,
+	updated_by text DEFAULT NULL
+);

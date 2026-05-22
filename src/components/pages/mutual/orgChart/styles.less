@@ -1,0 +1,230 @@
+.org-tree-container {
+  position: relative;
+  .status-bar {
+    position: absolute;
+    right: 20px;
+    top: 34px;
+    > span {
+      border: 1px solid #cacaca;
+      padding: 3px 3px 3px 10px;
+      margin-left: 5px;
+      border-radius: 3px;
+    }
+  }
+  #level-filter {
+    .ant-menu-item {
+      margin: 0px !important;
+      border-bottom: 1px solid #e2e2e2;
+      padding: 32px 20px !important;
+      .ant-menu-title-content {
+        width: 100% !important;
+      }
+    }
+    .level_complete {
+      border-left: 2px solid #52c41a;
+      background: #f5ffef;
+    }
+  }
+  .org-tree {
+    overflow: auto;
+    width: max-content;
+    margin: 0 auto;
+    text-align: center;
+    min-width: 300px;
+  }
+  .org-tree ul {
+    padding-top: 20px;
+    position: relative;
+
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+  }
+
+  .org-tree li {
+    float: left;
+    text-align: center;
+    list-style-type: none;
+    position: relative;
+    padding: 20px 5px 0 5px;
+
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+  }
+
+  /*We will use ::before and ::after to draw the connectors*/
+
+  .org-tree li::before,
+  .org-tree li::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 50%;
+    border-top: 1px solid #ccc;
+    width: 50%;
+    height: 20px;
+  }
+  .org-tree li::after {
+    right: auto;
+    left: 50%;
+    border-left: 1px solid #ccc;
+  }
+
+  .org-tree li:only-child::after,
+  .org-tree li:only-child::before {
+    display: none;
+  }
+
+  .org-tree li:only-child {
+    padding-top: 0;
+  }
+
+  .org-tree li:first-child::before,
+  .org-tree li:last-child::after {
+    border: 0 none;
+  }
+
+  .org-tree li:last-child::before {
+    border-right: 1px solid #ccc;
+    border-radius: 0 5px 0 0;
+    -webkit-border-radius: 0 5px 0 0;
+    -moz-border-radius: 0 5px 0 0;
+  }
+  .org-tree li:first-child::after {
+    border-radius: 5px 0 0 0;
+    -webkit-border-radius: 5px 0 0 0;
+    -moz-border-radius: 5px 0 0 0;
+  }
+
+  .org-tree ul ul::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    border-left: 1px solid #ccc;
+    width: 0;
+    height: 20px;
+  }
+
+  // .org-tree li a {
+  //   border: 1px solid #ccc;
+  //   padding: 5px 10px;
+  //   text-decoration: none;
+  //   color: #666;
+  //   font-family: arial, verdana, tahoma;
+  //   font-size: 11px;
+  //   display: inline-block;
+
+  //   border-radius: 5px;
+  //   -webkit-border-radius: 5px;
+  //   -moz-border-radius: 5px;
+
+  //   transition: all 0.5s;
+  //   -webkit-transition: all 0.5s;
+  //   -moz-transition: all 0.5s;
+  // }
+
+  // .org-tree li a:hover,
+  // .org-tree li a:hover + ul li a {
+  //   background: #c8e4f8;
+  //   color: #000;
+  //   border: 1px solid #94a0b4;
+  // }
+
+  // .org-tree li a:hover + ul li::after,
+  // .org-tree li a:hover + ul li::before,
+  // .org-tree li a:hover + ul::before,
+  // .org-tree li a:hover + ul ul::before {
+  //   border-color: #94a0b4;
+  // }
+
+  .org-tree ul:first-child {
+    display: flex;
+    // align-items: center;
+    justify-content: center;
+    padding: 10px 0px;
+  }
+  .card-inner {
+    width: 90px;
+    margin: 0 auto;
+    position: relative;
+    .btn_box {
+      border: 1px solid #d4d4d4;
+      width: 90px;
+      padding: 10px 5px !important;
+      background: #fff;
+      border-radius: 5px;
+      box-shadow: 2px 2px 4px #00000021;
+      // cursor: pointer;
+    }
+    .active {
+      border: 2px solid #52c41a;
+      background: #f5ffef;
+    }
+    .in_active {
+      border: 2px solid #fa8c16;
+      background: #fff7ed;
+    }
+    .vacant {
+      border: 2px solid #4b91ff;
+      background: #f5f9ff;
+    }
+  }
+  .card-inner .btn_box:hover {
+    box-shadow: unset;
+  }
+  .org-tree ul {
+    margin: 0px;
+    padding: 0px;
+    padding-top: 20px;
+  }
+
+  .org-tree .heading,
+  .org-tree .sub-heading {
+    display: block;
+    font-size: 0.8em;
+  }
+  .org-tree .heading {
+    padding-top: 5px;
+  }
+  .org-tree .btn_to_link {
+    padding: 0px;
+  }
+  .org-tree .back_btn {
+    border: 1px solid #afafaf;
+    border-radius: 30px;
+    padding: 4px 11px 2px 7px;
+    position: absolute;
+    left: -80px;
+    top: 30px;
+  }
+} //End org-tree-container
+
+@media (max-width: 881px) {
+  .org-tree-container {
+    .status-bar {
+      position: unset;
+      padding-bottom: 5px;
+      > span {
+        margin: 0px;
+        border: unset;
+        border-radius: 0;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        padding-left: 7px;
+      }
+    }
+  }
+} //End 881
+
+@media (max-width: 576px) {
+  .org-tree-container .org-tree li{
+    padding:20px 0px 0 0px;
+  }
+  .org-tree-container .card-inner .btn_box{
+    width: 86px;
+    padding:6px 2px !important;
+    font-size: 12px;
+  }
+}//End 476

@@ -1,0 +1,191 @@
+@import '~antd/dist/antd.less';
+@import './less-variables.less';
+@import './antd-custom.less';
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.ant-layout {
+  background: @app-content-bg-color;
+}
+.app-content {
+  // display: flex;
+  // flex-direction: column;
+  // flex-shrink: 0;
+  // justify-content: space-between;
+  // height: 90vh;
+
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  justify-content: space-between;
+  height: calc(88.8vh - 0px);
+  // border: 2px solid red;
+  background-color: @app-content-bg-color;
+  // border:2px solid red;
+}
+.app-container {
+  padding: @app-container-padding;
+}
+
+.container,
+.tab-container {
+  padding: 25px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: rgba(0, 0, 0, 0.1) 1px 1px 20px;
+  border: 1px solid @app-border-color;
+  overflow: auto;
+}
+
+.btn_to_link {
+  cursor: pointer;
+  background: unset;
+  border: unset;
+  padding: 0px;
+}
+
+.form-style {
+  // .ant-form-item-control-input-content{margin-bottom:0px;}
+  .ant-form-item-control-input-content > input[type='text'],
+  .ant-form-item-control-input-content > .ant-input-password,
+  .ant-select-selector {
+    padding: 7px 10px;
+    -moz-box-shadow: inset 0 -5px 10px -10px #0b203b;
+    -webkit-box-shadow: inset 0 -5px 10px -10px #0b203b;
+    box-shadow: inset 0 -5px 10px -10px #0b203b;
+  }
+  .ant-select-single:not(.ant-select-customize-input) .ant-select-selector {
+    height: 38px;
+    padding: 3px 11px;
+  }
+  .ant-form-item,
+  .ant-form-item-has-error {
+    margin-bottom: 15px;
+  }
+  .ant-form-item-explain {
+    // border:1px solid red;
+    text-align: right;
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+    bottom: -25px;
+  }
+  .ant-form-item-label {
+    padding-bottom: 2px;
+  }
+} //End form-style
+
+.hr-1 {
+  border: 0.1px dashed #c5c5c5;
+  border-bottom: none;
+}
+.success {
+  color: #4caf50;
+}
+.pending {
+  color: #ff9800;
+}
+.delete {
+  color: red;
+}
+
+.tab-right-bar {
+  position: absolute;
+  left: 25px;
+  bottom: 41px;
+  z-index: 5;
+  .border-box {
+    // border: 1px solid red;
+  }
+  > span {
+    border: 1px solid #cacaca;
+    padding: 3px 3px 3px 10px;
+    margin-left: 5px;
+    border-radius: 3px;
+  }
+}
+
+.notify-container {
+  width: 290px;
+  .ant-dropdown-menu-item,
+  .ant-dropdown-menu-submenu-title {
+    height: auto;
+  }
+  .ant-dropdown-menu-item {
+    border-bottom: 1px dashed #d4d4d4;
+  }
+  .ant-dropdown-menu-item:last-child {
+    border: unset;
+  }
+  .heading-title {
+    background: white;
+    cursor: unset;
+    border-bottom: 1px solid #d4d4d4;
+    .heading-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      // font-weight: 500;
+      font-size: 12px;
+    }
+  }
+  .notify_block {
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .img {
+    margin-right: 15px;
+  }
+  .title {
+    width: 190px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .message {
+    font-size: 11px;
+    color: #7b7b7b;
+  }
+  .close_btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    border-radius: 30px;
+    padding: 5px 5px 5px 5px;
+    font-size: 12px;
+    line-height: 0;
+  }
+}
+// .tablet-view-padding-bottom,
+
+//Responsive
+@media (max-width: 991px) {
+  .view-padding-bottom-991{padding-bottom: 15px;}
+}
+@media (max-width: 767px) {
+  .view-padding-bottom-767{padding-bottom: 10px;}
+  .view-padding-bottom-767-15{padding-bottom: 15px;}
+}
+@media (max-width: 576px) {
+  .view-padding-bottom-576-15{
+    padding-bottom: 15px;
+  }
+  .app-container {
+    padding: 10px;
+  }
+  .container,
+  .tab-container {
+    padding:15px;
+  }
+} // End 476
